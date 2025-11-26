@@ -19,8 +19,7 @@ export const handleChatWithToolsMCP = async function (
     {
       requestInit: {
         headers: {
-          Authorization:
-            'Bearer mcp_m2m_eatALp3vjy_GJPhizVMA-2K3TEixOyRCf8xboGC2s9U_44c996a225ad475b',
+          Authorization: 'Bearer **********************************************',
         },
       },
     }
