@@ -1,0 +1,16 @@
+{
+  "name": "shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./schema/structured-data-Schema.js",
+  "types": "./schema/structured-data-Schema.ts",
+  "exports": {
+    "./schema/structured-data-Schema": {
+      "import": "./schema/structured-data-Schema.js",
+      "types": "./schema/structured-data-Schema.ts"
+    }
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}
